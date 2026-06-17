@@ -1,1 +1,1 @@
-# python-jonurney-using-JN
+# python-journey-using-JN
